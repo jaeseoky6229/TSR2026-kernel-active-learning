@@ -1,0 +1,8 @@
+# 실험에 쓴 버전 (Python 3.12). torch 는 CUDA 버전에 맞는 빌드를 설치 (CPU 만으로도 실행 가능)
+torch==2.6.0
+gpytorch==1.15.2
+linear_operator==0.6.1
+numpy==2.2.6
+scipy==1.14.1
+pandas==2.2.3
+matplotlib==3.9.2
