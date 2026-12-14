@@ -10,3 +10,5 @@ Thumbs.db
 
 # 다시 실행하면 생기는 실행별 상세 결과 (용량이 큼)
 results/**/*.pkl
+research_db/pdf/
+research_db/status.csv
