@@ -12,3 +12,4 @@ Thumbs.db
 results/**/*.pkl
 research_db/pdf/
 research_db/status.csv
+results/s8_vs/
